@@ -1,0 +1,5 @@
+.github/
+  workflows/
+    daily-picks.yml    ← paste the workflow YAML
+main.py                ← paste the Python script
+requirements.txt       ← paste the 3 dependencies
